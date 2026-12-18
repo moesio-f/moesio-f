@@ -10,7 +10,8 @@ Machine Learning · Optimization · Learning Analytics
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=3Xr6bNkAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8984-4001)
 [![Lattes](https://img.shields.io/badge/CNPq%20Lattes-1F5C99?style=flat-square)](http://lattes.cnpq.br/2052605083076286)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:moesio.wenceslau@ufrpe.br)
+[![CESAR Email](https://img.shields.io/badge/CESAR%20Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mwsf@cesar.org.br)
+[![UFRPE Email](https://img.shields.io/badge/UFRPE%20Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:moesio.wenceslau@ufrpe.br)
 [![Personal Email](https://img.shields.io/badge/Personal%20Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:moesio.f@gmail.com)
 
 </div>
@@ -81,19 +82,16 @@ My work sits at the intersection of **machine learning**, **optimization**, and 
 
 </details>
 
-## Featured Projects
-
-| Project | Description |
-| --- | --- |
-| [**cla**](https://github.com/moesio-f/cla) | C linear algebra library with CUDA support and Python bindings. |
-| [**decc**](https://github.com/moesio-f/decc) | Cooperative co-evolutionary differential evolution algorithms in Python. |
-| [**sarlopt**](https://github.com/moesio-f/sarlopt) | Single-agent reinforcement learning for global optimization. |
-| [**invest-earnings-dashboard**](https://github.com/moesio-f/invest-earnings-dashboard) | Exploratory dashboard for investment earnings. |
-
 ---
 
 <div align="center">
+<img src=".images/cesar-logo.png" height="44" alt="CESAR"/>
+&nbsp;&nbsp;
+<img src=".images/aib-logo.png" height="44" alt="aiB"/>
+&nbsp;&nbsp;
+<img src=".images/aibox-logo.png" height="44" alt="AiBox Lab"/>
+&nbsp;&nbsp;
 <img src=".images/ufrpe-marca.jpg" height="56" alt="UFRPE"/>
 <br/>
-<sub>Federal Rural University of Pernambuco · Recife, Pernambuco, Brazil</sub>
+<sub>CESAR · aiB · AiBox Lab · Federal Rural University of Pernambuco · Recife, Pernambuco, Brazil</sub>
 </div>
